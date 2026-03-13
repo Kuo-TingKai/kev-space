@@ -1,0 +1,5 @@
+# Optional: for pytest HTML report
+# pytest
+# pytest-html
+
+# No required deps for basic run; tests use stdlib (unittest, socket, struct)
